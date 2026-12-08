@@ -55,19 +55,53 @@ Se diseñó y compiló una aplicación nativa para **Android (`SanaEscenciaApp`)
 ## Capturas de Pantalla
 
 ### 1. Inicio de Sesión, Registro y Recuperación de Contraseña
-> *(IMAGEN ADJUNTA)*
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/75ba1783-a9be-4527-954c-9b52797d33e9" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/f9a4d03f-8c54-4bcf-a3ce-41bb871db672" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/9253c358-7a18-42c5-8878-33858cb15fba" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/0f938a14-0f1a-4696-98bd-7467ca875a8f" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/e9fb40fc-ff16-4701-af40-270796ec9e48" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/cf5fe899-47d6-4d18-a34b-cda86de04e95" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/888a3764-6823-46d6-8939-c35400eeae59" width="220" alt="Login"/>
+</p>
 
 ### 2. Panel de Paciente: Servicios, Catálogo Natural y Nosotros (GPS)
-> *(IMAGEN ADJUNTA)*
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a3b77c02-27c1-47fd-9e7c-1303f64b1fb2" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/1895e709-f4de-4a62-afda-12c4f808d369" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/7be0c0fb-9390-42fe-b4d1-d0cb78288025" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/ad68726e-1698-498c-9fe5-956cc21c0711" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/c3de87ac-89f4-4abb-b652-5e5ec35f9020" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/8a7e97e1-10ca-4cc4-8245-e457b18195c2" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/c3d7ccd6-cb02-44cf-8c89-d99fe178eacc" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/266e8801-3db1-4bb4-aaf2-184539098bdf" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/39d56ca3-7e22-4828-abd4-dcad9e9a86f2" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/d6a16410-9359-4c93-9e04-759b2d2dc70b" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/5d75eea5-fdb4-40db-8a74-1b0d6f118f38" width="220" alt="Login"/>
+</p>
 
-### 3. Agendamiento de Citas (Clima en Tiempo Real Los Vilos, Boxes y Modalidad)
-> *(IMAGEN ADJUNTA)*
+### 3. Vista de Profesional: Agenda de Turnos y Antecedentes de Pacientes
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/68917937-440e-4e8a-a79a-fa0bb2bced5a" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/b704a9b6-add0-46ee-82a9-8146f9df1718" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/7c262ded-24b2-4983-9089-05c1afc0920b" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/be5a01bf-7ab2-49f9-ae61-1fbf8604e31c" width="220" alt="Login"/>
+  <img src="https://github.com/user-attachments/assets/622a6d73-49d7-4219-a28e-790706677472" width="220" alt="Login"/>
+</p>
 
-### 4. Vista de Profesional: Agenda de Turnos y Antecedentes de Pacientes
-> *(IMAGEN ADJUNTA)*
-
-### 5. Vista de Administrador: Control de los 8 Boxes, Citas, Profesionales y Productos
-> *(IMAGEN ADJUNTA)*
+### 4. Vista de Administrador: Control de los 8 Boxes, Citas, Profesionales y Productos
+<p align="center">
+<img src="https://github.com/user-attachments/assets/a069e336-a3ba-457e-82ef-9524ed157bb1" width="220" alt="Login"/>
+<img src="https://github.com/user-attachments/assets/7dc2b0d9-fa95-4946-8516-809a5f193271" width="220" alt="Login"/>
+<img src="https://github.com/user-attachments/assets/10873223-9098-49aa-bdc0-485f3a2e5fae" width="220" alt="Login"/>
+<img src="https://github.com/user-attachments/assets/f34fb039-e6bd-4629-9f5d-d61b644cbc7e" width="220" alt="Login"/>
+<img src="https://github.com/user-attachments/assets/d5a7f13d-4844-49ec-866e-cb394e8d642c" width="220" alt="Login"/>
+<img src="https://github.com/user-attachments/assets/29dd6c4d-c192-4792-b254-28d90aaf6c98" width="220" alt="Login"/>
+<img src="https://github.com/user-attachments/assets/df92f8ba-0365-4b4c-8ff7-8b90c123264c" width="220" alt="Login"/>
+<img src="https://github.com/user-attachments/assets/e940331e-5658-482e-ae83-7b7ae6f73690" width="220" alt="Login"/>
+<img src="https://github.com/user-attachments/assets/34f8e806-204a-4baa-b59a-1c7c0bb33b1f" width="220" alt="Login"/>
+<img src="https://github.com/user-attachments/assets/a4641447-f9b1-408f-9e8d-3d10544b99f5" width="220" alt="Login"/>
+</p>
 
 ---
 
@@ -202,7 +236,7 @@ flowchart TD
 
 Demostración completa del flujo de usuario, consumo de API de clima, agendamiento con asignación de box/turno, notificaciones nativas y sincronización con el backend Spring Boot:
 
-> *(IMAGEN ADJUNTA)*
+[> *(Ver video demostrativo)*](https://drive.google.com/file/d/1ZcAJKz0y3iEI5jQCqpNvUIM3xpP4ch0M/view?usp=sharing)
 
 ---
 
